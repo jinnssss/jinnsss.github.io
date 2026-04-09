@@ -1,0 +1,37 @@
+# Jins Alias
+
+> IT Technical Support Specialist based in Melbourne, Australia with 2+ years of experience in help desk services, system administration, and enterprise IT support.
+
+## About
+Jins Alias is a dedicated IT professional currently working as a Service Desk Analyst at Country Fire Authority (CFA) in Victoria, Australia. He holds a Master of Information Technology from Griffith University and specialises in Level 1-2 technical support, Active Directory/Azure AD administration, and ITIL-based service management. Known for resolving 50+ weekly support tickets while maintaining 95%+ customer satisfaction.
+
+## Experience
+- **Service Desk Analyst** at Country Fire Authority (Nov 2025 – Present) — Level 1 & 2 desktop support, Microsoft 365, Active Directory, Azure AD, ITIL practices
+- **IT Technical Support Specialist** at Vanity Monde (Jan 2025 – Nov 2025) — WordPress/WooCommerce support, server monitoring, DNS and hosting management
+- **System Administration Specialist** at ClickAtHome.com.au (Mar 2024 – Jul 2025) — Help desk for 200+ users, Azure AD, Microsoft 365, Shopify migration
+- **IT Support Specialist** at Cognizant Technology Solutions (Dec 2021 – Feb 2023) — High-volume service desk, SCCM device deployment, PowerShell automation
+
+## Education
+- Master of Information Technology — Griffith University, Gold Coast (2024)
+- Bachelor of Technology — Anna University, India (2022), First Class with Distinction
+
+## Technical Skills
+- **Help Desk & ITSM:** ITIL 4 Foundations, ServiceNow, JIRA, Ticket Management, Remote Desktop
+- **Infrastructure & Cloud:** Active Directory, Azure AD, Intune, DNS, DHCP, VPN, Group Policy, MDM
+- **Operating Systems:** Windows 10/11, macOS, Linux, Microsoft 365, Google Workspace, SCCM
+- **Automation & Security:** PowerShell, Python, Patch Management, Antivirus Deployment, Backup Solutions
+- **Web & E-commerce:** WordPress, WooCommerce, cPanel, Website Performance Optimization
+
+## Key Topics
+- IT Technical Support and Help Desk Operations
+- Active Directory and Azure AD Administration
+- Microsoft 365 and Google Workspace Support
+- ITIL Service Management and ITSM Best Practices
+- PowerShell Scripting and IT Automation
+- Network Troubleshooting and VPN Configuration
+- System Administration for Windows and macOS
+
+## Contact
+- **Location:** Mill Park, VIC 3082, Australia
+- **Email:** mailfor.jins@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/jinsalias
